@@ -1,6 +1,8 @@
 ## Prioritaire
 
 * Optimiser le process de commande (wording + positionnement des boutons)
+* Login Facebook
+* Partage réseaux sociaux
 
 ## Autre
 
@@ -10,9 +12,7 @@
 * Design : responsive
 * Design : optimisation
 * Réalisation d'un film de présentation
-* Login Facebook
 * Parrainage
-* Partage réseaux sociaux
 * Gestion des délais de fermeture/ouverture au niveau du comptoir et non de l'association
 * Notification e-mail au producteur lorsque le niveau des stocks est bas
 * Gestion des relais
