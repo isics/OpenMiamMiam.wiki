@@ -1,18 +1,14 @@
 ## Prioritaire
 
-* Retour à la commande après la création de compte
-* Personnalisation des e-mails sortant : e-mail expéditeur + coordonnées dans le footer
-* Optimiser le process de commande (wording + positionnement des boutons) _JL Favreau, CIVAM31, le 13/10/14_
+* Optimiser le process de commande (wording + positionnement des boutons)
 
 ## Autre
 
 * Prévoir une page "Votre inscription a déjà été confirmée" au lieu d'une 404
 * Refondre homepage pour accueillir plus de comptoirs 
 * Rédaction d'un guide d'utilisation
-* Support de formation
 * Design : responsive
 * Design : optimisation
-* Mise en place outils d'animation du réseau
 * Réalisation d'un film de présentation
 * Login Facebook
 * Parrainage
